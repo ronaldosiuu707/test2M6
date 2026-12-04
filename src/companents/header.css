@@ -1,0 +1,13 @@
+.nav-link {
+  border: none;
+  background: transparent;
+  font-size: 9px;
+  padding: 3px 0 5px;
+  cursor: pointer;
+  color: #111;
+  text-decoration: none;
+}
+
+.nav-link.active {
+  border-bottom: 2px solid #087cff;
+}

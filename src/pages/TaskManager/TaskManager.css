@@ -1,0 +1,65 @@
+
+.task-manager {
+    padding: 30px;
+    color: #007bff;
+}
+
+.task-manager h2,
+.task-manager h3 {
+    margin-bottom: 20px;
+}
+
+.task-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.task-form input,
+.task-form select {
+    padding: 10px;
+    border: 1px solid #333;
+    border-radius: 20px;
+}
+
+.task-form button {
+    background: #4da6ff;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 25px;
+    cursor: pointer;
+}
+
+.task-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.task-card {
+    border: 1px solid #333;
+    border-radius: 15px;
+    padding: 15px;
+    color: black;
+}
+
+.task-card p {
+    font-size: 12px;
+}
+
+.task-card button {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    border-radius: 15px;
+    background: white;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .task-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
